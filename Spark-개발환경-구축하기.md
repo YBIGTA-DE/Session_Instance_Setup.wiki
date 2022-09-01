@@ -225,7 +225,7 @@ $ pip install pyspark
 
 ### 4-3. spark 설치
 
-1. 스파크 다운로드 및 설치=
+1. 스파크 다운로드 및 설치
 
 [Spark 다운로드 페이지](https://spark.apache.org/downloads.html)에서 현재 우리의 하둡 버전에 맞는 스파크를 다운받자 
 
