@@ -10,9 +10,9 @@
 
 #### 1-1. [AWS를 이용하여 구축하기](https://github.com/YBIGTA-DE/Session_Instance_Setup/wiki/AWS-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#aws-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
 
-### 2. [Jupyter notebook 실습 환경 구축](https://github.com/YBIGTA-DE/Session_Instance_Setup/wiki/Jupyter-Notebook-%EC%8B%A4%EC%8A%B5-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
+### 2. [Jupyter notebook 실습 환경 구축하기](https://github.com/YBIGTA-DE/Session_Instance_Setup/wiki/Jupyter-Notebook-%EC%8B%A4%EC%8A%B5-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 
-### 3. [Spark 개발 환경 구축]()
+### 3. [Spark 개발 환경 구축하기](https://github.com/YBIGTA-DE/Session_Instance_Setup/wiki/Spark-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 
 ### 4. HIVE 설치 (WIP)
 
