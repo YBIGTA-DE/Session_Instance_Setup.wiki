@@ -1,12 +1,12 @@
 와이빅타 데이터 엔지니어링 팀 실습을 위한 환경설정 가이드
 
 ## 📌 목적
-- 와이빅타 DE팀 주니어 세션 실습에 필요한 환경을 클라우드 환경을 이용해 구축한다.
+- 와이빅타 DE팀 주니어 세션 실습에 필요한 환경(Hadoop, Spark, Jupyter Notebook)을 클라우드 환경을 이용해 구축한다.
 - `~/.bashrc` 를 이용한 쉘 환경 설정에 대해 이해한다.
 
 ## 📌 순서
 ---
-### 1.  클라우드를 이용한 인스턴스 시작
+### 1.  클라우드를 이용하여 인스턴스 시작
 
 #### 1-1. [AWS를 이용하여 구축하기](https://github.com/YBIGTA-DE/Session_Instance_Setup/wiki/AWS-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#aws-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
 
