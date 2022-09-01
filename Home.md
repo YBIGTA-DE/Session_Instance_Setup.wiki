@@ -8,7 +8,7 @@
 ---
 ### 1.  클라우드를 이용한 인스턴스 시작
 
-#### 1-1. [AWS를 이용하여 구축하기]()
+#### 1-1. [AWS를 이용하여 구축하기](https://github.com/YBIGTA-DE/Session_Instance_Setup/wiki/AWS-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#aws-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
 
 ### 2. [Jupyter notebook 실습 환경 구축]()
 
