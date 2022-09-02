@@ -8,7 +8,6 @@
 - 이 인스턴스는 방학 세션때도 사용하기 때문에 학기가 끝났다고 지우면 눈물이 난다
 
 ## 📌 순서
----
 ### 1.  클라우드를 이용하여 인스턴스 시작
 
 #### 1-1. [AWS를 이용하여 구축하기](https://github.com/YBIGTA-DE/Session_Instance_Setup/wiki/AWS-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0#aws-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
