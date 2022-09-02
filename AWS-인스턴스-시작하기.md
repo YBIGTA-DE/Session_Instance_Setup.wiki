@@ -26,10 +26,10 @@
 | 유형 | 포트 범위 | 설명 |
 | -- | -- | -- |
 | SSH | 22 | SSH를 이용한 인스턴스 접속 |
-| TCP | 4040 | Spark Web UI | 
-| TCP | 8088 | YARN Resource Manager | 
-| TCP | 9870 | HDFS Namenode UI | 
-| TCP | 10001 | Jupyter Notebook | 
+| 사용자 지정 TCP | 4040 | Spark Web UI | 
+| 사용자 지정 TCP | 8088 | YARN Resource Manager | 
+| 사용자 지정 TCP | 9870 | HDFS Namenode UI | 
+| 사용자 지정 TCP | 10001 | Jupyter Notebook | 
 
 ![스크린샷 2022-09-02 오전 1 26 31](https://user-images.githubusercontent.com/75557859/187968691-5747c384-4070-4910-b916-c53f236c53dc.png)
 
