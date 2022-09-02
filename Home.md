@@ -1,4 +1,6 @@
 와이빅타 데이터 엔지니어링 팀 실습을 위한 환경설정 가이드
+[기존 셋업 가이드](https://github.com/YBIGTA/EngineeringTeam/wiki/01.-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%83%9D%EC%84%B1-%EB%B0%8F--Python-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)의 내용을 최신화하였다.
+
 
 ## 📌 목적
 - 와이빅타 DE팀 주니어 세션 실습에 필요한 환경(Hadoop, Spark, Jupyter Notebook)을 클라우드 환경을 이용해 구축한다.
@@ -19,5 +21,4 @@
 ### 4. HIVE 설치 (WIP)
 
 ## 📌 참고
-기존 셋업 가이드 - [링크](https://github.com/YBIGTA/EngineeringTeam/wiki/01.-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%83%9D%EC%84%B1-%EB%B0%8F--Python-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
 
