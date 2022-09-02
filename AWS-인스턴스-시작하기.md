@@ -1,8 +1,8 @@
 # AWS 인스턴스 시작하기
 
-> 이 튜토리얼에서 사용하는 인스턴스 정보
-> OS : Amazon linux 2
-> 인스턴스 : m4.xlarge
+> 이 튜토리얼에서 사용하는 인스턴스 정보  
+> OS : Amazon linux 2  
+> 인스턴스 : m4.xlarge  
 > 스토리지 볼륨 : 40GB
 
 ### 0. AWS 리전 확인하기 
