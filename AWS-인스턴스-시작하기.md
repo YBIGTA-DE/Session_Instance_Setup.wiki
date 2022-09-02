@@ -1,4 +1,10 @@
 # AWS 인스턴스 시작하기
+
+> 이 튜토리얼에서 사용하는 인스턴스 정보
+> OS : Amazon linux 2
+> 인스턴스 : m4.xlarge
+> 스토리지 볼륨 : 40GB
+
 ### 0. AWS 리전 확인하기 
 - 아마존에서 공식적으로 지원하는 *ap-northeast-2* 서울 리전을 선택한다.
 
@@ -45,14 +51,12 @@
 
 #### 3-3. 인스턴스 유형 선택
 - AWS에서 빌리고자 하는 컴퓨터의 사양을 선택한다.
-- DE팀 세션에서는 `t3.xlarge` 인스턴스를 선택했다.
+- DE팀 세션에서는 `m4.xlarge` 인스턴스를 선택했다.
 	- 인스턴스 선택 이유
 		- [스파크 Hardware Provisioning Guide](https://spark.apache.org/docs/0.9.0/hardware-provisioning.html)
-		- AWS에서는 다양한 인스턴스를 제공하는데, 동일한 스펙이어도 인스턴스 별 사양이 다르다 - [Amazon EC2 인스턴스 유형](https://aws.amazon.com/ko/ec2/instance-types/)
+		- AWS에서는 다양한 인스턴스를 제공하는데, 동일한 스펙이어도 인스턴스 별 사양 및 사용 목적이 다르다 - [Amazon EC2 인스턴스 유형](https://aws.amazon.com/ko/ec2/instance-types/)
 		- DE팀에서의 사용 목적은 원격 개발환경 구축(`PySpark`, `Jupyter Notebook`, ...)이기 때문에 여러가지 인스턴스 중 범용 인스턴스를 선택했다.
 			- 실제로 스파크 클러스터 사용 목적으로는 메모리 최적화 인스턴스를 선택하는 것이 좋다.
-		- 범용 인스턴스 중 원하는 스펙에서 시간당 가격이 가장 낮은 인스턴스를 선택하였다.
-![스크린샷 2022-08-29 오전 1 50 59](https://user-images.githubusercontent.com/75557859/187969009-8cd25a37-a5a0-4c47-a15a-5ac25197d88a.png)
 
 #### 3-4. 키 페어 선택
 키 페어는 앞으로 인스턴스에 연결할 때 사용할 키이다. 키에 사용할 이름을 선택하고, 발급받아 안전한 곳에 저장하도록 한다.
