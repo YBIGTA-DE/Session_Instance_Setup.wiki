@@ -108,6 +108,17 @@ $ openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout mykey.key -out myc
 ```
 
 다음으로 관련 설정을 `jupyter_notebook_config.py` 설정 파일에 추가해준다. 
+
+```bash
+# 홈 디렉토리로 이동
+$ cd ~
+# 주피터 설정이 들어있는 폴더로 이동
+$ cd .jupyter
+# vim 또는 nano 편집기로 편집하기
+$ vim jupyter_notebook_config.py
+```
+
+붙여넣을 설정은 아래와 같다.
 ```python
 c = get_config()
 
@@ -133,7 +144,9 @@ $ jupyter notebook
 https://${ec2-ip-address}:10001
 ```
 
-"접속 시 연결이 비공개가 아닙니다" 하는 메시지가 뜰건데, 이는 우리가 발급받은 SSL 인증서가 fully-compliant 하지 않기 때문이다.
+참고: `macOS` 에서는 크롬 말고 사파리로 접속하자.
+
+접속 시 "연결이 비공개가 아닙니다" 하는 메시지가 뜰건데, 이는 우리가 발급받은 SSL 인증서가 fully-compliant 하지 않기 때문이다.
 
 **에러 1** 
 - 만약 접속이 되지 않고, permission 관련 에러가 뜬다면, jupyter를 종료하고 아래와 같이 해보자
@@ -165,4 +178,3 @@ $jupyter notebook
 
 
 
-참고: `macOS` 에서는 크롬 말고 사파리로 접속하자.
