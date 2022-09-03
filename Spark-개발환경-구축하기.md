@@ -155,16 +155,16 @@ $ hdfs namenode -format
 ```
 
 ### passphraseless SSH 설정
-하둡은 ssh를 이용해서 자식 노드들과 통신하므로 passphraselsess ssh를 설정해 주어야 한다.
+하둡은 ssh를 이용해서 자식 노드들과 통신하는데, 비밀번호 없이 통신이 가능하도록 passphraselsess ssh를 설정해 주어야 한다.
 
-설정이 되어 있는지 확인해보자.
+관련 설정이 되어 있는지 확인하는 명령어는 다음과 같다.
 ```bash
 $ ssh localhost
 Permission denied (publickey,gssapi-keyex,gssapi-with-mic).
 ```
 
 위와 같이 나온다면 ssh에 비밀번호 없이 접속하기 설정이 되어있지 않은 것이다.
-다음 명령어를 통해 설정하자.
+다음 명령어를 통해 설정을 해 주자.
 ```bash
 $ cd ~ 
 $ ssh-keygen -t rsa -P '' -f ~/.ssh/id_rsa
@@ -231,7 +231,7 @@ $ pip install pyspark
 
 1. 스파크 다운로드 및 설치
 
-[Spark 다운로드 페이지](https://spark.apache.org/downloads.html)에서 현재 우리의 하둡 버전에 맞는 스파크를 다운받자 
+[Spark 다운로드 페이지](https://spark.apache.org/downloads.html)에서 현재 우리의 하둡 버전에 맞는 스파크를 다운받자.
 
 ```bash
 $ cd ~
