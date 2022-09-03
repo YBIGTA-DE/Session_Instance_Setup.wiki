@@ -35,8 +35,11 @@ export PATH=$CONDA_HOME/bin:$JAVA_HOME/bin:$PATH
 `~/.bashrc` 설정을 바꾼 이후에는 `source ~/.bashrc` 로 설정을 적용시켜주자.
 
 ## 2. Scala 설치
-스칼라 공식 문서로 가면 설치 방법을 확인할 수 있다 - [링크](https://www.scala-lang.org/download/)
-똑같이 복붙해서 설치하자
+스칼라 [공식 문서](https://www.scala-lang.org/download/)로 가면 설치 방법을 확인할 수 있다.
+
+![image](https://user-images.githubusercontent.com/75557859/188269180-46ba572f-090d-4b86-abaf-896650b16400.png)
+
+여기에서 Linux 설치 코드를 똑같이 복사해서 설치하자.
 
 ```bash
 $ source ~/.bash_profile
@@ -89,6 +92,7 @@ This command was run using /home/ec2-user/hadoop/share/hadoop/common/hadoop-comm
 ```bash
 $ cd ~/hadoop/etc/hadoop
 ```
+해당 폴더에는 하둡 관련 여러 설정 파일들이 있는데, 아래의 설정 코드들을 붙여넣어주면 된다.
 
 `core-site.xml`
 - 하둡 daemon 관련 설정 파일
