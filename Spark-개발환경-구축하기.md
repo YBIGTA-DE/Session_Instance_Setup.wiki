@@ -243,7 +243,7 @@ $ wget https://dlcdn.apache.org/spark/spark-3.3.0/spark-3.3.0-bin-hadoop3.tgz
 $ tar -xvzf spark-3.3.0-bin-hadoop3.tgz
 
 # Symlink 설정하기
-$ ln -s spark-3.3.0-bin-hadoop3.tgz spark
+$ ln -s spark-3.3.0-bin-hadoop3 spark
 ```
 
 2. `~/.bashrc` 설정
