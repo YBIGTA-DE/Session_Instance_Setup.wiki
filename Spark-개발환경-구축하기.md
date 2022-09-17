@@ -73,6 +73,9 @@ export HADOOP_COMMON_HOME="$HOME/hadoop"
 export HADOOP_HDFS_HOME="$HOME/hadoop"
 export YARN_HOME="$HOME/hadoop"
 
+export HADOOP_OPTS="-Djava.library.path=$HADOOP_HOME/lib/native"
+export HADOOP_COMMON_LIB_NATIVE_DIR=$HADOOP_HOME/lib/native
+
 export PATH=$CONDA_HOME/bin:$JAVA_HOME/bin:$HADOOP_HOME/bin:$PATH
 ```
 
@@ -127,7 +130,24 @@ $ cd ~/hadoop/etc/hadoop
                 <name>mapreduce.framework.name</name>
                 <value>yarn</value>
         </property>
+        <property>
+                <name>yarn.app.mapreduce.am.env</name>
+                <value>HADOOP_MAPRED_HOME=/home/ec2-user/hadoop</value>
+        </property>
+        <property>
+                <name>mapreduce.map.env</name>
+                <value>HADOOP_MAPRED_HOME=/home/ec2-user/hadoop</value>
+        </property>
+        <property>
+                <name>mapreduce.reduce.env</name>
+                <value>HADOOP_MAPRED_HOME=/home/ec2-user/hadoop</value>
+        </property>
+        <property>
+                <name>mapreduce.application.classpath</name>
+                <value>/home/ec2-user/hadoop/etc/hadoop:/home/ec2-user/hadoop/share/hadoop/common/lib/*:/home/ec2-user/hadoop/share/hadoop/common/*:/home/ec2-user/hadoop/share/hadoop/hdfs:/home/ec2-user/hadoop/share/hadoop/hdfs/lib/*:/home/ec2-user/hadoop/share/hadoop/hdfs/*:/home/ec2-user/hadoop/share/hadoop/mapreduce/*:/home/ec2-user/hadoop/share/hadoop/yarn:/home/ec2-user/hadoop/share/hadoop/yarn/lib/*:/home/ec2-user/hadoop/share/hadoop/yarn/*</value>
+        </property>
 </configuration>
+
 ```
 
 `yarn-site.xml`
