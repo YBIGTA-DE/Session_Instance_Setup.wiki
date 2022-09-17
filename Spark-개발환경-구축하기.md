@@ -135,7 +135,7 @@ $ cd ~/hadoop/etc/hadoop
 <configuration>
         <property>
                 <name>yarn.nodemanager.aux-services</name>
-                <value>mapreduce_suffle</value>
+                <value>mapreduce_shuffle</value>
         </property>
         <property>
                 <name>yarn.nodemanager.auxservices.mapreduce.shuffle.class</name>
