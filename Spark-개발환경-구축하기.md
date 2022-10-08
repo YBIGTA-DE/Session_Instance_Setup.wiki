@@ -73,7 +73,7 @@ export HADOOP_COMMON_HOME="$HOME/hadoop"
 export HADOOP_HDFS_HOME="$HOME/hadoop"
 export YARN_HOME="$HOME/hadoop"
 
-export HADOOP_OPTS="-Djava.library.path=$HADOOP_HOME/lib/native"
+export HADOOP_OPTS="$HADOOP_OPTS -Djava.library.path=$HADOOP_HOME/lib/native"
 export HADOOP_COMMON_LIB_NATIVE_DIR=$HADOOP_HOME/lib/native
 
 export PATH=$CONDA_HOME/bin:$JAVA_HOME/bin:$HADOOP_HOME/bin:$PATH
