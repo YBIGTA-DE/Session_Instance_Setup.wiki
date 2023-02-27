@@ -42,7 +42,8 @@ export PATH=$CONDA_HOME/bin:$JAVA_HOME/bin:$PATH
 여기에서 Linux 설치 코드를 똑같이 복사해서 설치하자.
 
 만약 위 방법으로 설치가 안된다면 
-```cd ~
+```bash
+$ cd ~
 
 $ wget http://downloads.lightbend.com/scala/2.11.8/scala-2.11.8.rpm
 
@@ -267,14 +268,14 @@ $ pip install pyspark
 ```bash
 $ cd ~
 
-# Spark 다운로드 (3.3.0)
-$ wget https://dlcdn.apache.org/spark/spark-3.3.0/spark-3.3.0-bin-hadoop3.tgz
+# Spark 다운로드 (3.3.2)
+$ wget https://dlcdn.apache.org/spark/spark-3.3.2/spark-3.3.2-bin-hadoop3.tgz
 
 # Spark 설치
-$ tar -xvzf spark-3.3.0-bin-hadoop3.tgz
+$ tar -xvzf spark-3.3.2-bin-hadoop3.tgz
 
 # Symlink 설정하기
-$ ln -s spark-3.3.0-bin-hadoop3 spark
+$ ln -s spark-3.3.2-bin-hadoop3 spark
 ```
 
 2. `~/.bashrc` 설정
