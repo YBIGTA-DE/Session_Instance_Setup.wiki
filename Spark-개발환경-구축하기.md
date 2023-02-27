@@ -53,6 +53,8 @@ $ scala -version
 ```
 이 방법으로 설치해보자
 
+scala 설치 후 아래 명령어로 scala가 잘 설치됐는지 확인하자
+
 ```bash
 $ source ~/.bash_profile
 
