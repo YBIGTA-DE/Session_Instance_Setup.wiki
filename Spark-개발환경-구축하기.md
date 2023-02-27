@@ -41,6 +41,17 @@ export PATH=$CONDA_HOME/bin:$JAVA_HOME/bin:$PATH
 
 여기에서 Linux 설치 코드를 똑같이 복사해서 설치하자.
 
+만약 위 방법으로 설치가 안된다면 
+```cd ~
+
+$ wget http://downloads.lightbend.com/scala/2.11.8/scala-2.11.8.rpm
+
+$ sudo yum install scala-2.11.8.rpm
+
+$ scala -version
+```
+이 방법으로 설치해보자
+
 ```bash
 $ source ~/.bash_profile
 
