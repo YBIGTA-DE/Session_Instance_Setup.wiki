@@ -41,7 +41,7 @@ export PATH=$CONDA_HOME/bin:$JAVA_HOME/bin:$PATH
 
 여기에서 Linux 설치 코드를 똑같이 복사해서 설치하자.
 
-만약 위 방법으로 설치가 안된다면 
+만약 위 방법으로 설치가 안된다면 아래 방법으로 설치해보자.
 ```bash
 $ cd ~
 
@@ -51,7 +51,7 @@ $ sudo yum install scala-2.11.8.rpm
 
 $ scala -version
 ```
-이 방법으로 설치해보자
+
 
 scala 설치 후 아래 명령어로 scala가 잘 설치됐는지 확인하자
 
