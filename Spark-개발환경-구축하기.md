@@ -27,7 +27,7 @@ $ java -XshowSettings:properties -version 2>&1 > /dev/null | grep 'java.home'
     
 
 
-- `~/.bashrc`
+- `vim ~/.bashrc`
 ```bash
 export CONDA_HOME="/home/ec2-user/anaconda3"
 export JAVA_HOME="/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.362.b08-1.amzn2.0.1.x86_64/jre"
