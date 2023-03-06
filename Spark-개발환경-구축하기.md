@@ -34,7 +34,6 @@ export JAVA_HOME="/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.362.b08-1.amzn2.0.1.x86_
 
 export PATH=$CONDA_HOME/bin:$JAVA_HOME/bin:$PATH
 ```
-* 참고: JAVA_HOME에 설정할 경로는 readlink -f /usr/bin/javac 명령어를 통해 확인할 수 있다
 
 `~/.bashrc` 설정을 바꾼 이후에는 `source ~/.bashrc` 로 설정을 적용시켜주자.
 
