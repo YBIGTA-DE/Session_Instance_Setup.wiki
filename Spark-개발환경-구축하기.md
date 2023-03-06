@@ -54,15 +54,9 @@ $ sudo yum install scala-2.11.8.rpm
 
 $ scala -version
 ```
-
-
-scala 설치 후 아래 명령어로 scala가 잘 설치됐는지 확인하자
-
-```bash
+scala 버전이 잘 뜬다면 설치가 완료된 것이다.
 $ source ~/.bash_profile
 
-$ scala -version
-```
 
 ## 3. Hadoop 설치
 
