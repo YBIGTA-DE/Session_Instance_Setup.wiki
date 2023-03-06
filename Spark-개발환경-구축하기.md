@@ -55,7 +55,7 @@ $ scala -version
 # 설치파일 삭제
 $ rm -rf scala-2.11.8.rpm
 ```
-scala 버전이 잘 뜬다면 설치가 완료된 것이다.
+Scala 버전이 잘 뜬다면 설치가 완료된 것이다.
 
 
 
