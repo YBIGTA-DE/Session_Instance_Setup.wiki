@@ -277,10 +277,13 @@ $ tar -xvzf spark-3.3.2-bin-hadoop3.tgz
 
 # Symlink 설정하기
 $ ln -s spark-3.3.2-bin-hadoop3 spark
+
+# 설치파일 삭제
+$ rm -rf spark-3.3.2-bin-hadoop3.tgz
 ```
 
 2. `~/.bashrc` 설정
-`~/.bashrc`
+`vim ~/.bashrc`
 ```bash
 # spark가 설치된 폴더
 export SPARK_HOME="$HOME/spark"
