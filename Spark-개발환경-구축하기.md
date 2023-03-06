@@ -11,9 +11,9 @@ $ sudo yum install java-1.8.0-openjdk-devel.x86_64
 자바가 잘 설치되었는지 확인해 보자
 ```bash
 $ java -version
-openjdk version "1.8.0_332"
-OpenJDK Runtime Environment (build 1.8.0_332-b09)
-OpenJDK 64-Bit Server VM (build 25.332-b09, mixed mode)
+openjdk version "1.8.0_362"
+OpenJDK Runtime Environment (build 1.8.0_362-b08)
+OpenJDK 64-Bit Server VM (build 25.362-b08, mixed mode)
 ```
 
 다음으로 `~/.bashrc` 에 `JAVA_HOME` 설정을 해주자
