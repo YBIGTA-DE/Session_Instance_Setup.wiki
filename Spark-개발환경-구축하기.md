@@ -21,9 +21,8 @@ OpenJDK 64-Bit Server VM (build 25.362-b08, mixed mode)
 현재 `JAVA_HOME`은 다음 명령어로 확인할 수 있다.
 ```bash
 $ java -XshowSettings:properties -version 2>&1 > /dev/null | grep 'java.home'
-```
-```bash
-출력 결과 예시 : java.home = /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.332.b09-1.amzn2.0.2.x86_64/jre
+
+출력 결과 예시 : java.home = /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.362.b08-1.amzn2.0.1.x86_64/jre
 ```
     
 
