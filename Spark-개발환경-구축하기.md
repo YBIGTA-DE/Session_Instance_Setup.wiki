@@ -47,15 +47,13 @@ export PATH=$CONDA_HOME/bin:$JAVA_HOME/bin:$PATH
 만약 위 방법으로 설치가 안된다면 아래 방법으로 설치해보자.
 ```bash
 $ cd ~
-
 $ wget http://downloads.lightbend.com/scala/2.11.8/scala-2.11.8.rpm
-
 $ sudo yum install scala-2.11.8.rpm
-
+$ source ~/.bash_profile
 $ scala -version
 ```
 scala 버전이 잘 뜬다면 설치가 완료된 것이다.
-$ source ~/.bash_profile
+
 
 
 ## 3. Hadoop 설치
