@@ -51,6 +51,9 @@ $ wget http://downloads.lightbend.com/scala/2.11.8/scala-2.11.8.rpm
 $ sudo yum install scala-2.11.8.rpm
 $ source ~/.bash_profile
 $ scala -version
+
+# 설치파일 삭제
+$ rm -rf scala-2.11.8.rpm
 ```
 scala 버전이 잘 뜬다면 설치가 완료된 것이다.
 
