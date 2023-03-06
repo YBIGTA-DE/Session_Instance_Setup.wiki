@@ -90,6 +90,7 @@ export HADOOP_COMMON_LIB_NATIVE_DIR=$HADOOP_HOME/lib/native
 
 export PATH=$CONDA_HOME/bin:$JAVA_HOME/bin:$HADOOP_HOME/bin:$PATH
 ```
+`~/.bashrc` 설정을 바꾼 이후에는 `source ~/.bashrc` 로 설정을 적용시켜주자.
 
 하둡이 잘 설치되었는지 확인해보자
 ```bash
