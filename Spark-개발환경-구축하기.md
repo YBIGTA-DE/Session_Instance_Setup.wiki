@@ -179,7 +179,7 @@ $ cd ~/hadoop/etc/hadoop
 
 `hadoop-env.sh`
 ```bash
-export JAVA_HOME="/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.332.b09-1.amzn2.0.2.x86_64/jre"
+export JAVA_HOME="/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.362.b08-1.amzn2.0.1.x86_64/jre"
 ```
 
 설정한 내용을 적용하자.
