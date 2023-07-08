@@ -66,14 +66,14 @@ Scala 버전이 잘 뜬다면 설치가 완료된 것이다.
 ```bash
 $ cd ~
 # 하둡 설치 패키지 다운로드
-$ wget https://dlcdn.apache.org/hadoop/common/hadoop-3.3.6/hadoop-3.3.6-src.tar.gz
-$ tar -xvf hadoop-3.3.6-src.tar.gz
+$ wget https://dlcdn.apache.org/hadoop/common/hadoop-3.3.4/hadoop-3.3.4.tar.gz
+$ tar -xvf hadoop-3.3.4.tar.gz
 
 # 설치파일 삭제
-$ rm -rf hadoop-3.3.6-src.tar.gz
+$ rm -rf hadoop-3.3.4.tar.gz
 
 # 편의를 위해 Symlink를 설정해주자.
-$ ln -s hadoop-3.3.6-src hadoop
+$ ln -s hadoop-3.3.4 hadoop
 ```
 
 하둡을 설치했으니, 다시 관련 `~/.bashrc` 설정을 해주자.
