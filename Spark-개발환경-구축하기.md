@@ -181,7 +181,7 @@ $ cd ~/hadoop/etc/hadoop
 ```bash
 export JAVA_HOME="/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.362.b08-1.amzn2.0.1.x86_64/jre"
 ```
-JAVA_HOME은 java -XshowSettings:properties -version 2>&1 > /dev/null | grep 'java.home' 명령어의 실행 결과로 나온 값으로 설정한다.
+JAVA_HOME은 `java -XshowSettings:properties -version 2>&1 > /dev/null | grep 'java.home'` 명령어의 실행 결과로 나온 값으로 설정한다.
 
 설정한 내용을 적용하자.
 ```bash
