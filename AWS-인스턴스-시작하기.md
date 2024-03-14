@@ -18,8 +18,9 @@ AWS 계정 보안에 신경쓰지 않으면 해킹으로 큰 비용 손실이 �
 
 이 튜토리얼에서 사용하는 인스턴스 정보  
 
-- OS : Amazon Linux 2  
-- 인스턴스 : m4.xlarge  
+- OS : Ubuntu Server 22.04 LTS
+- 아키텍쳐: 64bit x86
+- 인스턴스 : m4.xlarge
 - 스토리지 볼륨 : 40GB
 
 ### 0. AWS 리전 확인하기
@@ -76,14 +77,16 @@ EC2 인스턴스를 생성하기 전에, 편의를 위해 저희가 인스턴스
 
 ![스크린샷 2022-08-29 오전 2 07 36](https://user-images.githubusercontent.com/75557859/187968930-639ce0fa-6ca7-4379-888a-955760144c07.png)
 
-#### 3-2. OS 선택
+#### 3-2. OS 및 아키텍처 선택
 
-- OS는 리눅스 기반 OS를 선택하면 되는데, Amazon Linux는 AWS에서 first-class support를 해 주기 때문에 Amazon Linux를 사용합니다.
-- 유의사항: Amazon Linux는 Redhat 계열 Linux이며, 일반적으로 사용되는 Ubuntu(Debian 계열)과 호환이 안 됩니다.
+- OS는 Ubuntu Server 22.04 LTS를 사용합니다.
+- 유의사항: Amazon Linux는 Redhat 계열 Linux이며, 여러분들께서 익숙하실 Ubuntu(Debian 계열)과 호환이 안 됩니다. 때때로 같은 Redhat인 CentOS와도 호환이 안 됩니다.
   - 대표적으로 `apt`가 아닌 `yum`을 사용해야 합니다.
   - 따라서 구글링 시 Amazon Linux 사용중임을 명시해야 원하는 자료를 얻을 수 있습니다.
+  - 이러한 불편을 막기 위해 Ubuntu로 고정합니다.
+- 아키텍처는 64비트 x86(기본값)으로 둡니다.
 
-![스크린샷 2022-08-29 오전 1 33 47](https://user-images.githubusercontent.com/75557859/187968967-6ee84981-ea55-46e8-901a-f2fbe7e54421.png)
+<img width="766" alt="image" src="https://github.com/YBIGTA-DE/Session_Instance_Setup/assets/53282609/cec4e3d1-0c78-415e-a3e3-e6268bc7b35d">
 
 #### 3-3. 인스턴스 유형 선택
 
