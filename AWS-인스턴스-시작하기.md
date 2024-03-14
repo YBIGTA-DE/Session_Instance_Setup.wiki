@@ -140,6 +140,25 @@ EC2 인스턴스를 생성하기 전에, 편의를 위해 저희가 인스턴스
 
 ![스크린샷 2022-08-29 오전 2 10 42](https://user-images.githubusercontent.com/75557859/187969199-e82630aa-5c5d-4526-a302-0c0ddc5c469d.png)
 
-### 5. 꺼진 EC2도 다시보기
+## 인스턴스 연결하기
+
+![image](https://github.com/YBIGTA-DE/Session_Instance_Setup/assets/53282609/3758dd4e-32be-45e7-9d24-e61a994a6bd1)
+
+![image](https://github.com/YBIGTA-DE/Session_Instance_Setup/assets/53282609/999945ee-b3a6-41d8-baff-b562f561d429)
+
+1. 인스턴스를 선택하고 "연결" 버튼을 누릅니다.
+2. "SSH 클라이언트" 탭을 선택합니다.
+3. 여러분의 로컬 환경에서 콘솔을 열고, 표시된 가이드대로 명령어들을 수행합니다. `chmod`는 최초 한 번만 하면 되고, 연결 시 콘솔에 제공되는 `ssh` 예시를 그대로 복붙해 연결하시면 됩니다.
+4. 아래 사진과 같이 연결되면 정상입니다.
+
+```sh
+# pem 파일이 있는 곳으로 이동, 혹은 pem 파일을 홈 위치로 옮기기
+chmod 400 "${my_pem}.pem" # 파일 권한 부여. 최초 1회만
+ssh -i "${my_pem}.pem" ec2-user@ec2-${public_ip}.ap-northeast-2.compute.amazonaws.com
+```
+
+![image](https://github.com/YBIGTA-DE/Session_Instance_Setup/assets/53282609/430b6767-5b85-4acb-80b4-64c41c4784cd)
+
+## 꺼진 EC2도 다시보기
 
 - DE팀에서 사용하는 인스턴스의 대여 비용이 상당하기 때문에, 실습이 끝난 후 꼭 인스턴스의 중지 여부를 잘 확인하세요.
