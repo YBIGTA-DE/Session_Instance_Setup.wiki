@@ -143,7 +143,9 @@ EC2 인스턴스를 생성하기 전에, 편의를 위해 저희가 인스턴스
 
 ![스크린샷 2022-08-29 오전 2 10 42](https://user-images.githubusercontent.com/75557859/187969199-e82630aa-5c5d-4526-a302-0c0ddc5c469d.png)
 
-## 인스턴스 연결하기
+## 인스턴스 연결 및 자바 설치하기
+
+### 인스턴스 ssh 연결
 
 ![image](https://github.com/YBIGTA-DE/Session_Instance_Setup/assets/53282609/3758dd4e-32be-45e7-9d24-e61a994a6bd1)
 
@@ -160,7 +162,44 @@ chmod 400 "${my_pem}.pem" # 파일 권한 부여. 최초 1회만
 ssh -i "${my_pem}.pem" ec2-user@ec2-${public_ip}.ap-northeast-2.compute.amazonaws.com
 ```
 
-![image](https://github.com/YBIGTA-DE/Session_Instance_Setup/assets/53282609/430b6767-5b85-4acb-80b4-64c41c4784cd)
+![ssh 연결 완료](https://github.com/YBIGTA-DE/Session_Instance_Setup/assets/53282609/8c197b37-41c9-4bd1-9bf4-0aa0d69ca79e)
+
+### Java (OpenJDK 21) 설치
+
+여러분들의 EC2에는 Java가 없을 것입니다.
+
+![image](https://github.com/YBIGTA-DE/Session_Instance_Setup/assets/53282609/02f3d488-fd7c-4c67-b3db-c79a8dfd2a81)
+
+다음 명령어로 설치합니다: `sudo apt install openjdk-21-jdk`
+
+- `apt`가 없다면, OS를 Ubuntu 22.04로 했는지 확인해보세요. Amazon Linux 2에는 `apt`가 없습니다.
+- 중간에 뭔가 물어보는데, Y를 타이핑하고 엔터를 누릅니다.
+- 설치가 잘 되었다면 아래와 같이 버전을 확인할 수 있게 됩니다.
+
+![image](https://github.com/YBIGTA-DE/Session_Instance_Setup/assets/53282609/7657f4fb-c437-453d-89b1-8668b34dd725)
+
+## EC2 인스턴스 시작 템플릿 만들기
+
+환경설정이 꼬이는 등의 이유로 EC2를 종료하고 다시 만드는 경우가 빈번합니다.  
+가장 좋은 방식은 매 세션마다 새 EC2 인스턴스를 만드는 것이겠지만, 다소 번거로울 수 있습니다.  
+다만 필요할 때 새로 만드는 것을 망설이시면 안 됩니다.
+
+다행히 AWS에서 이 옵션들을 시작 템플릿으로 만드는 기능을 제공합니다!  
+새 인스턴스를 아주 편하게 만들 수 있습니다.
+
+이 기능을 이용해서 섹션 3 "EC2 인스턴스 시작"에서 설정한 것들을 전부 템플릿으로 만들어봅시다.  
+EC2 인스턴스를 새로 만들 때, 이 템플릿을 불러와서 바로 만들면 됩니다.  
+섹션 3를 요약해보면, 다음이 설정되어야 합니다.
+
+- OS 및 아키텍처: Quick Start 탭에서 Ubuntu Server 22.04, x86
+- 인스턴스 유형: m4.xlarge
+- 키 페어
+- 보안 그룹
+- 스토리지: gp3 (템플릿에서는 기본이 gp2일겁니다. gp3가 권장입니다.), 40GB
+
+![image](https://github.com/YBIGTA-DE/Session_Instance_Setup/assets/53282609/a0f350f3-63b8-4e7f-8f75-5f0d56fb3a15)
+
+우상단의 "작업" > "템플릿으로 인스턴스 시작"을 눌러서 인스턴스를 생성하실 수 있습니다.
 
 ## 꺼진 EC2도 다시보기
 
